@@ -19,7 +19,7 @@ To study these effects under real driving conditions, our team conducted vehicle
 The experiments were conducted on urban roads in Wuhan, China. As shown in Figure 1, the smartphones were mounted on the dashboard below the front windshield to represent typical smartphone placement for in-vehicle navigation. Five smartphone models were used, including the Redmi K40, Redmi K50, Xiaomi Mi 8, vivo X200 Pro mini, and Google Pixel 9. Raw GNSS measurements were recorded using Google's GNSSLogger application at a nominal sampling interval of **1 s**. [Google GNSSLogger](https://github.com/google/gps-measurement-tools)
 
 <div align="center">
-  <img src="./fig/device.png" alt="Vehicle platform and sensor setup" width="400">
+  <img src="https://raw.githubusercontent.com/planet1007/Urban-Multi-Device-Multi-Scenario-Smartphone-GNSS-Dataset/main/fig/device.png" alt="Vehicle platform and sensor setup" width="400">
 </div>
 
 <p align="center"><em>Figure 1. Vehicle platform and sensor setup for the experiments on urban roads in Wuhan.</em></p>
@@ -45,8 +45,8 @@ The table below lists the GNSS constellations and frequency bands supported by t
 The routes cover typical environments, including open roads, tree-lined roads, urban canyons, areas beneath overpasses, and tunnels. These sequences can be used to compare smartphone GNSS positioning and velocity estimation performance under different signal reception conditions.
 
 <div align="center">
-  <a href="./fig/场景图.pdf">
-    <img src="./fig/scenes.png" alt="Collection routes and typical environments" width="650">
+  <a href="https://github.com/planet1007/Urban-Multi-Device-Multi-Scenario-Smartphone-GNSS-Dataset/blob/main/fig/%E5%9C%BA%E6%99%AF%E5%9B%BE.pdf">
+    <img src="https://raw.githubusercontent.com/planet1007/Urban-Multi-Device-Multi-Scenario-Smartphone-GNSS-Dataset/main/fig/scenes.png" alt="Collection routes and typical environments" width="650">
   </a>
   <p><em>Figure 2. Collection routes and typical environments.</em></p>
 </div>

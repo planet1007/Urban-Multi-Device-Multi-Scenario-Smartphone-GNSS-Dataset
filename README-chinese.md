@@ -19,7 +19,7 @@
 车载试验在武汉市城市道路开展。如图 1 所示，手机通过支架固定在前挡风玻璃下方的仪表台上，模拟日常车载导航中的手机摆放方式。实验共涉及五款机型，包括 Redmi K40、Redmi K50、Xiaomi Mi 8、vivo X200 Pro mini 和 Google Pixel 9。使用 Google 开发的 GNSSLogger 应用记录原始 GNSS 观测，标称采样间隔为 **1 s**。 [Google GNSSLogger](https://github.com/google/gps-measurement-tools)
 
 <div align="center">
-  <img src="./fig/device.png" alt="车载采集平台与设备布置" width="400">
+  <img src="https://raw.githubusercontent.com/planet1007/Urban-Multi-Device-Multi-Scenario-Smartphone-GNSS-Dataset/main/fig/device.png" alt="车载采集平台与设备布置" width="400">
 </div>
 
 <p align="center"><em>图 1 武汉城市道路车载试验平台与设备布置。</em></p>
@@ -45,8 +45,8 @@
 采集路线涵盖开阔道路、林荫路段、城市峡谷、高架桥下方和隧道等典型场景，可用于比较不同信号接收条件下的手机 GNSS 定位与测速表现。
 
 <div align="center">
-  <a href="./fig/场景图.pdf">
-    <img src="./fig/scenes.png" alt="采集路线与典型场景" width="650">
+  <a href="https://github.com/planet1007/Urban-Multi-Device-Multi-Scenario-Smartphone-GNSS-Dataset/blob/main/fig/%E5%9C%BA%E6%99%AF%E5%9B%BE.pdf">
+    <img src="https://raw.githubusercontent.com/planet1007/Urban-Multi-Device-Multi-Scenario-Smartphone-GNSS-Dataset/main/fig/scenes.png" alt="采集路线与典型场景" width="650">
   </a>
   <p><em>图 2 采集路线与典型场景。</em></p>
 </div>
