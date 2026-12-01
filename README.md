@@ -1,5 +1,9 @@
 # Urban Multi-Device Multi-Scenario Smartphone GNSS Dataset
 
+[Project homepage](https://github.com/planet1007/Urban-Multi-Device-Multi-Scenario-Smartphone-GNSS-Dataset)
+
+[Data download](https://www.kaggle.com/datasets/planetwhusgg/urban-multi-scenario-smartphone-gnss-dataset)
+
 ## 1. Background and Introduction
 
 Location-based services and smart mobility applications require higher accuracy, continuity, and robustness from smartphone positioning. In 2016, Android 7.0 introduced access to raw Global Navigation Satellite System (GNSS) measurements. As smartphones began to support multiple GNSS constellations and frequency bands, researchers started using pseudorange, carrier-phase, and Doppler observations to study positioning and velocity estimation. Methods such as single point positioning (SPP), real-time kinematic (RTK), precise point positioning (PPP), and PPP-RTK have been explored. Existing studies have shown the potential for high-precision smartphone positioning under favorable observation conditions.
